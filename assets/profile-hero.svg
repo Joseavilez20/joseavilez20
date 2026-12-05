@@ -1,0 +1,248 @@
+<svg width="1000" height="860" viewBox="0 0 1000 860" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">José Avilés — AI Prompt Engineer &amp; Workflow Architect</title>
+  <desc id="desc">Clean editorial GitHub profile presentation card for José Avilés, AI Prompt Engineer and Workflow Architect, highlighting core capabilities, focus stack, personal foundation, and portfolio link.</desc>
+
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#1C1917" flood-opacity="0.05"/>
+    </filter>
+    <filter id="btnShadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#E8633A" flood-opacity="0.22"/>
+    </filter>
+    <linearGradient id="avatarBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#292524"/>
+      <stop offset="100%" stop-color="#171514"/>
+    </linearGradient>
+    <clipPath id="avatarClip">
+      <circle cx="785" cy="454" r="82"/>
+    </clipPath>
+    <style><![CDATA[
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif; }
+      .brand-title { font-size: 21px; font-weight: 800; fill: #1C1C1C; letter-spacing: 0.4px; }
+      .brand-sub { font-size: 14.5px; font-weight: 500; fill: #1C1C1C; letter-spacing: 2.6px; }
+      .brand-micro { font-size: 9px; font-weight: 600; fill: #6B6760; letter-spacing: 0.8px; }
+      .tagline { font-size: 12.5px; font-weight: 700; fill: #E8633A; letter-spacing: 1.3px; }
+      .hero-dark { font-size: 43px; font-weight: 800; fill: #1C1C1C; letter-spacing: -0.8px; }
+      .hero-accent { font-size: 43px; font-weight: 800; fill: #E8633A; letter-spacing: -0.8px; }
+      .subtitle { font-size: 17px; font-weight: 400; fill: #373532; }
+      .check-text { font-size: 15.5px; font-weight: 500; fill: #262523; }
+      .section-kicker { font-size: 11.5px; font-weight: 700; fill: #6E6A63; letter-spacing: 1.8px; }
+      .pill-label { font-size: 15px; font-weight: 700; fill: #1F1F1F; }
+      .card-kicker { font-size: 11.5px; font-weight: 700; fill: #E8633A; letter-spacing: 2px; }
+      .card-name { font-size: 27px; font-weight: 800; fill: #1C1C1C; letter-spacing: -0.3px; }
+      .card-bio { font-size: 13.5px; font-weight: 400; fill: #44403C; }
+      .footer-bold { font-size: 16.5px; font-weight: 800; fill: #1C1C1C; }
+      .footer-accent { font-size: 16.5px; font-weight: 800; fill: #E8633A; }
+      .footer-sub { font-size: 15px; font-weight: 600; fill: #2B2927; }
+      .cta-text { font-size: 14px; font-weight: 800; fill: #FFFFFF; letter-spacing: 1px; }
+      .monogram { font-size: 46px; font-weight: 800; fill: #F7F6F2; letter-spacing: 2px; }
+      .monogram-sub { font-size: 10px; font-weight: 700; fill: #E8633A; letter-spacing: 2.2px; }
+    ]]></style>
+  </defs>
+
+  <!-- Outer Editorial Canvas -->
+  <rect x="1" y="1" width="998" height="858" rx="22" fill="#F7F6F2" stroke="#E7E3DC" stroke-width="1.5"/>
+
+  <!-- ================= TOP HEADER BAR ================= -->
+  <g transform="translate(52, 42)">
+    <!-- Minimalist Geometric Emblem (Bowtie/Neural Wings + Orange Sparkle) -->
+    <path d="M2 8 C2 4 6 2 9 4 L23 14 L37 4 C40 2 44 4 44 8 L44 36 C44 40 40 42 37 40 L23 30 L9 40 C6 42 2 40 2 36 Z" fill="#18181B"/>
+    <!-- Tiny Orange 4-Point Sparkle -->
+    <path d="M23 33 L25 38 L30 40 L25 42 L23 47 L21 42 L16 40 L21 38 Z" fill="#E8633A"/>
+
+    <!-- Brand Stack -->
+    <text x="58" y="21" class="font-sans brand-title">AI &amp; WORKFLOW</text>
+    <text x="58" y="40" class="font-sans brand-sub">ENGINEERING</text>
+    <text x="58" y="54" class="font-sans brand-micro">GROUNDED IN <tspan fill="#E8633A" font-weight="700">COLOSSIANS 3:23</tspan></text>
+
+    <!-- Subtle Vertical Divider -->
+    <line x1="252" y1="8" x2="252" y2="50" stroke="#DCD8D0" stroke-width="1.5"/>
+
+    <!-- Top Right Tagline -->
+    <text x="276" y="34" class="font-sans tagline">AI PROMPTING  |  AGENTIC SYSTEMS  |  AUTOMATION</text>
+  </g>
+
+  <!-- ================= HERO HEADLINE BLOCK ================= -->
+  <g transform="translate(52, 166)">
+    <text x="0" y="0" class="font-sans hero-dark">Designing Structured AI Systems</text>
+    <text x="0" y="54" class="font-sans hero-accent">with Prompting, Agents, and Faith</text>
+
+    <!-- Short Orange Accent Rule -->
+    <rect x="0" y="74" width="84" height="4" rx="2" fill="#E8633A"/>
+
+    <!-- Subtitle Paragraph -->
+    <text x="0" y="114" class="font-sans subtitle">Building at the intersection of Artificial Intelligence, software architecture, and automation.</text>
+    <text x="0" y="140" class="font-sans subtitle">Connecting people, processes, data, and AI agents with clarity, discipline, and purpose.</text>
+  </g>
+
+  <!-- ================= MAIN 2-COLUMN SECTION ================= -->
+
+  <!-- LEFT COLUMN: 4 Checklist Items -->
+  <g transform="translate(52, 356)">
+    <!-- Item 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="22" height="22" rx="5" fill="#1F1F1F"/>
+      <path d="M6.2 11.3 L9.6 14.6 L15.8 7.8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="16.5" class="font-sans check-text">Architect reliable AI prompt &amp; agentic workflows</text>
+    </g>
+
+    <!-- Item 2 -->
+    <g transform="translate(0, 42)">
+      <rect x="0" y="0" width="22" height="22" rx="5" fill="#1F1F1F"/>
+      <path d="M6.2 11.3 L9.6 14.6 L15.8 7.8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="16.5" class="font-sans check-text">Connect people, code, data, and decision-making</text>
+    </g>
+
+    <!-- Item 3 -->
+    <g transform="translate(0, 84)">
+      <rect x="0" y="0" width="22" height="22" rx="5" fill="#1F1F1F"/>
+      <path d="M6.2 11.3 L9.6 14.6 L15.8 7.8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="16.5" class="font-sans check-text">Build scalable Cloud, DevOps &amp; software systems</text>
+    </g>
+
+    <!-- Item 4 -->
+    <g transform="translate(0, 126)">
+      <rect x="0" y="0" width="22" height="22" rx="5" fill="#1F1F1F"/>
+      <path d="M6.2 11.3 L9.6 14.6 L15.8 7.8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="16.5" class="font-sans check-text">Validate before scaling with disciplined execution</text>
+    </g>
+
+    <!-- Stack Kicker -->
+    <text x="0" y="184" class="font-sans section-kicker">CORE FOCUS &amp; STACK</text>
+
+    <!-- 2x3 Pill Grid -->
+    <!-- Row 1, Col 1: AI Prompting -->
+    <g transform="translate(0, 200)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+      <rect x="8" y="8" width="32" height="32" rx="7" fill="#2B7DE9"/>
+      <path d="M19 19 L15 24 L19 29 M29 19 L33 24 L29 29 M25.5 17.5 L22.5 30.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="52" y="29.5" class="font-sans pill-label">AI Prompting</text>
+    </g>
+
+    <!-- Row 1, Col 2: Agentic Workflows -->
+    <g transform="translate(272, 200)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+      <rect x="8" y="8" width="32" height="32" rx="7" fill="#1D3C3A"/>
+      <circle cx="19" cy="19" r="2.4" stroke="#FFFFFF" stroke-width="1.6"/>
+      <circle cx="29" cy="19" r="2.4" stroke="#FFFFFF" stroke-width="1.6"/>
+      <circle cx="24" cy="29" r="2.4" stroke="#FFFFFF" stroke-width="1.6"/>
+      <path d="M20.5 21 L23 26.8 M27.5 21 L25 26.8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="52" y="29.5" class="font-sans pill-label">Agentic Workflows</text>
+    </g>
+
+    <!-- Row 2, Col 1: AI Automation -->
+    <g transform="translate(0, 260)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+      <rect x="8" y="8" width="32" height="32" rx="7" fill="#1F1F1F"/>
+      <path d="M25 15 L18 25 H24 L23 33 L30 23 H24 L25 15 Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="52" y="29.5" class="font-sans pill-label">AI Automation</text>
+    </g>
+
+    <!-- Row 2, Col 2: Data & ML -->
+    <g transform="translate(272, 260)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+      <rect x="8" y="8" width="32" height="32" rx="7" fill="#D81B60"/>
+      <ellipse cx="24" cy="18.5" rx="6.5" ry="2.6" stroke="#FFFFFF" stroke-width="1.6"/>
+      <path d="M17.5 18.5 V24 C17.5 25.4 20.4 26.6 24 26.6 C27.6 26.6 30.5 25.4 30.5 24 V18.5" stroke="#FFFFFF" stroke-width="1.6"/>
+      <path d="M17.5 24 V29.2 C17.5 30.6 20.4 31.8 24 31.8 C27.6 31.8 30.5 30.6 30.5 29.2 V24" stroke="#FFFFFF" stroke-width="1.6"/>
+      <text x="52" y="29.5" class="font-sans pill-label">Data &amp; ML</text>
+    </g>
+
+    <!-- Row 3, Col 1: Cloud & DevOps -->
+    <g transform="translate(0, 320)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+      <rect x="8" y="8" width="32" height="32" rx="7" fill="#F59E0B"/>
+      <path d="M19.5 29 H29 C31 29 32.5 27.6 32.5 25.8 C32.5 24.1 31.3 22.8 29.7 22.6 C29.2 19.7 26.8 17.8 23.9 17.8 C21.2 17.8 19 19.6 18.4 22.1 C16.6 22.4 15.5 23.8 15.5 25.6 C15.5 27.5 17.1 29 19.5 29 Z" stroke="#FFFFFF" stroke-width="1.7" stroke-linejoin="round"/>
+      <text x="52" y="29.5" class="font-sans pill-label">Cloud &amp; DevOps</text>
+    </g>
+
+    <!-- Row 3, Col 2: Software Systems -->
+    <g transform="translate(272, 320)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+      <rect x="8" y="8" width="32" height="32" rx="7" fill="#6366F1"/>
+      <path d="M24 16 L31.5 20 L24 24 L16.5 20 L24 16 Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M16.5 24.5 L24 28.5 L31.5 24.5 M16.5 28.5 L24 32.5 L31.5 28.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="52" y="29.5" class="font-sans pill-label">Software Systems</text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: Warm Sand Profile Card -->
+  <g>
+    <rect x="622" y="348" width="326" height="376" rx="16" fill="#EAE6DF"/>
+
+    <!-- Circular Portrait / Monogram Frame -->
+    <circle cx="785" cy="454" r="82" fill="url(#avatarBg)"/>
+    <!-- Subtle Inner Geometric Rings -->
+    <g clip-path="url(#avatarClip)">
+      <circle cx="785" cy="454" r="66" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <circle cx="785" cy="454" r="50" stroke="#E8633A" stroke-opacity="0.24" stroke-width="1.2"/>
+      <!-- Replace this monogram group with <image href="data:image/jpeg;base64,..." x="703" y="372" width="164" height="164" preserveAspectRatio="xMidYMid slice"/> to embed a personal photo -->
+      <text x="785" y="464" text-anchor="middle" class="font-sans monogram">JA</text>
+      <text x="785" y="486" text-anchor="middle" class="font-sans monogram-sub">AI ARCHITECT</text>
+    </g>
+    <!-- Vibrant Orange Avatar Ring -->
+    <circle cx="785" cy="454" r="84" stroke="#E8633A" stroke-width="4.5" fill="none"/>
+
+    <!-- Profile Identity Text -->
+    <text x="785" y="576" text-anchor="middle" class="font-sans card-kicker">WORKFLOW ARCHITECT</text>
+    <text x="785" y="611" text-anchor="middle" class="font-sans card-name">José Avilés</text>
+
+    <!-- Short Orange Divider -->
+    <rect x="769" y="623" width="32" height="3.2" rx="1.6" fill="#E8633A"/>
+
+    <!-- Two Bio Lines -->
+    <text x="785" y="654" text-anchor="middle" class="font-sans card-bio">AI Prompt Engineer &amp; Systems Builder</text>
+    <text x="785" y="677" text-anchor="middle" class="font-sans card-bio">Faith, Discipline &amp; Purpose · @joseavilez20</text>
+  </g>
+
+  <!-- ================= BOTTOM WHITE FOOTER BAR ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="52" y="752" width="896" height="72" rx="14" fill="#FFFFFF" stroke="#ECEAE4" stroke-width="1"/>
+  </g>
+
+  <!-- Left 3-Step Workflow Icon Chain -->
+  <g transform="translate(72, 771)">
+    <!-- Step 1: Dark Icon (Idea / Workflow) -->
+    <rect x="0" y="0" width="34" height="34" rx="8" fill="#1F1F1F"/>
+    <circle cx="13" cy="13" r="2.2" stroke="#E8633A" stroke-width="1.6"/>
+    <circle cx="21" cy="21" r="2.2" stroke="#E8633A" stroke-width="1.6"/>
+    <path d="M15 13 H19 C20.2 13 21 13.8 21 15 V18.8" stroke="#E8633A" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Arrow 1 -->
+    <path d="M40 17 H52 M49 13.5 L53 17 L49 20.5" stroke="#78716C" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 2: Dark Icon (Validate / Shield) -->
+    <rect x="58" y="0" width="34" height="34" rx="8" fill="#1F1F1F"/>
+    <path d="M75 9.5 L82 12.2 V17.2 C82 21.3 79 24.4 75 25.8 C71 24.4 68 21.3 68 17.2 V12.2 L75 9.5 Z" stroke="#E8633A" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M72.3 17.4 L74.2 19.3 L78 15.3" stroke="#E8633A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Arrow 2 -->
+    <path d="M98 17 H110 M107 13.5 L111 17 L107 20.5" stroke="#78716C" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 3: Orange Icon (Purposeful Impact) -->
+    <rect x="116" y="0" width="34" height="34" rx="8" fill="#E8633A"/>
+    <circle cx="133" cy="14" r="3.2" stroke="#FFFFFF" stroke-width="1.7"/>
+    <path d="M126.5 24 C127.4 20.8 129.9 19.2 133 19.2 C136.1 19.2 138.6 20.8 139.5 24" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Middle Info Items -->
+  <g transform="translate(256, 788)">
+    <!-- Compass / Cycle Icon -->
+    <circle cx="0" cy="-5" r="8.5" stroke="#E8633A" stroke-width="1.6"/>
+    <path d="M0 -9.5 V-5 L3.2 -3.2" stroke="#E8633A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="18" y="1" class="font-sans footer-bold">LEARN · BUILD · <tspan class="footer-accent">VALIDATE</tspan></text>
+
+    <!-- Vertical Divider -->
+    <line x1="258" y1="-17" x2="258" y2="9" stroke="#E5E1D8" stroke-width="1.5"/>
+
+    <!-- Spark / Purpose Icon -->
+    <path d="M282 -13 L284 -7 L290 -5 L284 -3 L282 3 L280 -3 L274 -5 L280 -7 Z" stroke="#E8633A" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="298" y="1" class="font-sans footer-sub">Colossians 3:23</text>
+  </g>
+
+  <!-- Right Orange CTA Button -->
+  <g transform="translate(702, 765)" filter="url(#btnShadow)">
+    <rect x="0" y="0" width="228" height="46" rx="10" fill="#E8633A"/>
+    <text x="114" y="28" text-anchor="middle" class="font-sans cta-text">VIEW PORTFOLIO  →</text>
+  </g>
+</svg>
