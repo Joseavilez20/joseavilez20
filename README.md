@@ -1,31 +1,27 @@
 <p align="center">
-  <img src="./assets/neural-faith-architecture-workflow.svg" alt="The Lord-Centered AI Prompt Engineer and Workflow Architect — AI, Software, Automation, Leadership and Faith" width="100%" />
+  <a href="https://joseavilez20.gitlab.io/my-portfolio/">
+    <img src="./assets/profile-hero.svg" alt="José Avilés — Designing Structured AI Systems with Prompting, Agents, and Faith" width="100%" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://joseavilez20.gitlab.io/my-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=gitlab&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-E8633A?style=for-the-badge&logo=gitlab&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/joseavilespacheco/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-1F1F1F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:joseok56@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-57534E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <div align="center">
-  <h2 >The Lord-Centered AI Prompt Engineer & Workflow Architect</h2>
-
   <p>
     <em>“And whatsoever ye do, do it heartily, as to the Lord, and not unto men;”</em><br/>
     <strong>Colossians 3:23</strong>
   </p>
 </div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=Designing+AI-assisted+workflows;Building+systems+with+structure+and+purpose;Connecting+people%2C+software%2C+agents+and+decisions;Growing+in+technology%2C+discipline+and+faith" alt="Typing animation: AI workflows, purpose, software, faith" />
-</p>
 
 ---
 
@@ -70,62 +66,28 @@ Technology should not become vanity. It should serve a higher purpose.
 ## Knowledge Architecture
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Prompt%20Engineering-22D3EE?style=for-the-badge&logo=openai&logoColor=0F172A" alt="AI Prompt Engineering" />
-  <img src="https://img.shields.io/badge/Data%20Science-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Data Science" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-FACC15?style=for-the-badge&logo=tensorflow&logoColor=0F172A" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/AI%20Automation-06B6D4?style=for-the-badge&logo=githubactions&logoColor=white" alt="AI Automation" />
-  <img src="https://img.shields.io/badge/Agentic%20Workflows-A78BFA?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Agentic Workflows" />
+  <img src="https://img.shields.io/badge/AI%20Prompt%20Engineering-2B7DE9?style=for-the-badge&logo=openai&logoColor=white" alt="AI Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Agentic%20Workflows-1D3C3A?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Agentic Workflows" />
+  <img src="https://img.shields.io/badge/AI%20Automation-1F1F1F?style=for-the-badge&logo=githubactions&logoColor=white" alt="AI Automation" />
+  <img src="https://img.shields.io/badge/Data%20Science-D81B60?style=for-the-badge&logo=python&logoColor=white" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-F59E0B?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine Learning" />
 </p>
 
 <div align="center">
-  <img src="assets/diagram.png" alt="Diagram" />
+  <img src="assets/diagram.png" alt="Knowledge Architecture Diagram" />
 </div>
-
-<!--```mermaid
-architecture-beta
-    group wordofgod(mdi:book-open-page-variant)[Word of God]
-
-    service purpose(mdi:target)[Purpose] in wordofgod
-    service discipline(mdi:compass-outline)[Discipline] in wordofgod
-    service ailearning(mdi:brain)[AI Learning] in wordofgod
-    service promptengineering(mdi:message-text-outline)[Prompt Engineering] in wordofgod
-    service aiagents(mdi:robot-outline)[AI Agents] in wordofgod
-    service automationflows(mdi:autorenew)[Automation Flows] in wordofgod
-    service softwareprojects(mdi:code-braces)[Software Projects] in wordofgod
-    service collaborativeteams(mdi:account-group)[Collaborative Teams] in wordofgod
-    service technologypurpose(mdi:earth)[Technology With Purpose] in wordofgod
-
-    service datascience(mdi:database)[Data Science] in wordofgod
-    service machinelearning(mdi:chart-scatter-plot)[Machine Learning] in wordofgod
-    service robotics(mdi:robot-industrial)[Robotics] in wordofgod
-
-    purpose:R -- L:discipline
-    discipline:R -- L:ailearning
-    ailearning:R -- L:promptengineering
-    promptengineering:R -- L:aiagents
-    aiagents:R -- L:automationflows
-    automationflows:R -- L:softwareprojects
-    softwareprojects:R -- L:collaborativeteams
-    collaborativeteams:R -- L:technologypurpose
-
-    ailearning:B -- T:datascience
-    datascience:R -- L:machinelearning
-    machinelearning:R -- L:robotics
-    robotics:T -- B:automationflows
-```
--->
 
 ---
 
 ## Architecture of My Work
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Learn-111827?style=flat-square&logo=readme&logoColor=22D3EE" alt="Learn" />
-  <img src="https://img.shields.io/badge/Design-111827?style=flat-square&logo=figma&logoColor=A78BFA" alt="Design" />
-  <img src="https://img.shields.io/badge/Build-111827?style=flat-square&logo=github&logoColor=F8FAFC" alt="Build" />
-  <img src="https://img.shields.io/badge/Automate-111827?style=flat-square&logo=githubactions&logoColor=22D3EE" alt="Automate" />
-  <img src="https://img.shields.io/badge/Validate-111827?style=flat-square&logo=checkmarx&logoColor=FACC15" alt="Validate" />
-  <img src="https://img.shields.io/badge/Improve-111827?style=flat-square&logo=target&logoColor=A7F3D0" alt="Improve" />
+  <img src="https://img.shields.io/badge/Learn-1F1F1F?style=flat-square&logo=readme&logoColor=E8633A" alt="Learn" />
+  <img src="https://img.shields.io/badge/Design-1F1F1F?style=flat-square&logo=figma&logoColor=E8633A" alt="Design" />
+  <img src="https://img.shields.io/badge/Build-1F1F1F?style=flat-square&logo=github&logoColor=white" alt="Build" />
+  <img src="https://img.shields.io/badge/Automate-1F1F1F?style=flat-square&logo=githubactions&logoColor=E8633A" alt="Automate" />
+  <img src="https://img.shields.io/badge/Validate-E8633A?style=flat-square&logo=checkmarx&logoColor=white" alt="Validate" />
+  <img src="https://img.shields.io/badge/Improve-1F1F1F?style=flat-square&logo=target&logoColor=E8633A" alt="Improve" />
 </p>
 
 ```text
@@ -181,12 +143,12 @@ USEFUL TECHNOLOGY SOLUTION
 
 ---
 
-## GitHub Activity ![Profile Views](https://komarev.com/ghpvc/?username=joseavilez20&color=blue)
+## GitHub Activity ![Profile Views](https://komarev.com/ghpvc/?username=joseavilez20&color=E8633A&style=flat-square)
 
 <p align="center">
   <a href="https://github.com/joseavilez20">
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=joseavilez20&amp;layout=compact&amp;theme=tokyonight"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=joseavilez20&amp;layout=compact&amp;bg_color=F7F6F2&amp;title_color=1C1C1C&amp;text_color=373532&amp;border_color=E7E3DC&amp;border_radius=12"
       alt="Top programming languages"
       height="170"
       align="center"
@@ -194,7 +156,7 @@ USEFUL TECHNOLOGY SOLUTION
   </a>
   <a href="https://github.com/joseavilez20">
     <img
-      src="https://streak-stats.demolab.com/?user=joseavilez20&amp;theme=tokyonight"
+      src="https://streak-stats.demolab.com/?user=joseavilez20&amp;background=F7F6F2&amp;border=E7E3DC&amp;stroke=E7E3DC&amp;ring=E8633A&amp;fire=E8633A&amp;currStreakNum=1C1C1C&amp;sideNums=1C1C1C&amp;currStreakLabel=E8633A&amp;sideLabels=373532&amp;dates=6E6A63&amp;border_radius=12"
       alt="GitHub contribution streak"
       height="170"
       align="center"
@@ -259,4 +221,3 @@ Faith grounds my purpose. Discipline shapes my habits. Together, they guide how 
 <p align="center">
   <strong>Building with intelligence. Growing with purpose. Standing on faith.</strong>
 </p>
-
